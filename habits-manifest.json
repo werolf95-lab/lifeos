@@ -1,0 +1,25 @@
+{
+  "id": "/lifeos/MZ2_0.html",
+  "name": "Майстерня звичок 2.0",
+  "short_name": "Майстерня",
+  "description": "Конструктор звичок і рутин із синхронізацією Google Drive та Gemini.",
+  "start_url": "/lifeos/MZ2_0.html",
+  "scope": "/lifeos/MZ2_0.html",
+  "display": "standalone",
+  "background_color": "#f6f0e6",
+  "theme_color": "#2e624a",
+  "icons": [
+    {
+      "src": "./habits-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./habits-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
